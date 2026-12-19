@@ -6,12 +6,9 @@
 Hello, I am Arbib Nada  a Senior from National school For Computer Science--ENSIAS in Rabat Morocco .I'm a  passionate self-learner  and an obsessed with Data science.
 
 ### About Me 
-- 🌱 I’m currently learning  Time Series Forecasting , deep Reinforcment Learning , Big Data Analysis and Survival Analysis 🥰
-- 🤔 I’m looking for an end of study internship in Machine Learning/ Data Science
-- 💬 Ask me about Machine Learning , Deep Learning  and Data Science related topics
+- 🌱 I’m currently AI&Data Consultant at Deloitte 🥰
 - 📫 How to reach me: nadaarbib18@gmail.com
 - 😄 Pronouns: She/Her or TeamWorker😊
-- ⚡ Fun fact: Horror movies make me laugh out loud 😎
 
 ### Skills
 <img src='https://raw.githubusercontent.com/na-da191/na-da191/24222eac8802ed0bb08fc4a27f4543a6f2d8941b/Python-Dark.svg' alt='python' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/24222eac8802ed0bb08fc4a27f4543a6f2d8941b/R-Dark.svg' alt='R' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/24222eac8802ed0bb08fc4a27f4543a6f2d8941b/Java-Dark.svg' alt='Java' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/b648df3eebaebddf5396039ee7e01acb682e3544/C.svg' alt='C' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/def702d4611f38544469e7cda923f5ed6d572d43/TensorFlow-Dark.svg' alt='tensorFlow' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/def702d4611f38544469e7cda923f5ed6d572d43/PyTorch-Dark.svg' alt='Pytorch' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/def702d4611f38544469e7cda923f5ed6d572d43/MongoDB.svg' alt='MongoDb' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/fa168cba860acbc1fc82bb9a340112e9c9ef4108/Docker.svg' alt='docker' height='40'> <img src='https://raw.githubusercontent.com/na-da191/na-da191/f36b4db94093540d938c7ebda8ed416cecd5a8ee/MySQL-Dark.svg' alt='mysql' height='40'>
